@@ -1,0 +1,41 @@
+#include <iostream>
+#include <queue>
+using namespace std;
+int main() {
+    queue<string>studyTips;
+    studyTips.push("Study for 25 minutes and then take 5 minutes break");
+    studyTips.push("Revise your lessons regularly");
+    studyTips.push("Avoid studying in bed to stay focused");
+    queue<string>sportsTips;
+    sportsTips.push("Always keep drinking water");
+    sportsTips.push("Keep waking up early");
+    sportsTips.push("set your goal so you don't get lazy");
+    queue<string>healthTips;
+    healthTips.push("Get at least 8 hours of sleep each night");
+    healthTips.push("Drink enough water every day");
+    healthTips.push("Avoid too much sugar and fast food");
+    cout<<"choose your type of tips";
+    string choice;
+    cin>>choice;
+    if (choice=="study"){
+        while (!studyTips.empty()){
+            cout<<studyTips.front()<<endl;
+            studyTips.pop();
+        }
+    }
+    else if (choice=="sports"){
+        while (!sportsTips.empty()){
+            cout<<sportsTips.front()<<endl;
+            sportsTips.pop();
+        }
+    }
+    else if (choice=="health"){
+        while (!healthTips.empty()){
+            cout<<healthTips.front()<<endl;
+            healthTips.pop();
+        }
+    }
+    else {
+        cout<<"This type from tips not found"<<endl;
+    }
+    return 0;
